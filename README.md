@@ -1,4 +1,4 @@
-# Pulau-Dewata[index.html](https://github.com/user-attachments/files/27640198/index.html)
+# Pulau-Dewata(https://github.com/user-attachments/files/27640198/index.html)
 <!DOCTYPE html>
 <html lang="id">
 <head>
